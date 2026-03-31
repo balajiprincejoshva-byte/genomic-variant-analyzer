@@ -1,36 +1,73 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Genomic Variant Analyzer 🧬
 
-## Getting Started
+**A High-Performance, Client-Side Bioinformatics Pipeline for Genomic Divergence Mapping**
 
-First, run the development server:
+![Genomic Variant Analyzer Demo](./demo.gif) *(Add your Demo GIF here)*
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+The Genomic Variant Analyzer is a biotech-grade web platform engineered to process raw sequence data, map anomalous divergence against a reference genome, and generate sophisticated, research-oriented interpretation reports.
+
+It is built entirely as a zero-latency, client-side application to ensure strict data privacy when handling synthetic or mock FASTA/VCF file types.
+
+---
+
+## ⚡ Key Features
+
+- **Lightweight Local Alignment Engine (LLAE)**: A highly-optimized sliding-window heuristic algorithm that rapidly correlates query sequences against a dummy reference genome without requiring backend cluster compute.
+- **Rule-Based Annotation Matrix**: Maps structural deviations (SNPs, Insertions, Deletions) against parameterized positional markers, evaluating confidence and phenotypic impact (e.g., Synthetic Missense vs Frameshift).
+- **AI-Assisted Insight Interpolation**: Semantically translates raw arrays of statistical data into academic interpretations (Mutation Density Load, Divergent Node Analysis).
+- **Genomic Discrepancy Matrix (Comparison Mode)**: An isolated dual-upload engine capable of computing identical intersects and independent divergence factors between Sample A and Sample B.
+- **Elite Diagnostic Reporting**: A print-optimized rendering subsystem (`window.print()`) that structures results into black-and-white, research-ready documentation exports.
+
+---
+
+## 🧮 Architecture Overview
+
+```mermaid
+graph TD;
+    A[Upload Boundary <br/> FASTA / VCF] --> B{Parser Orchestrator};
+    B --> C[LLAE Alignment Engine];
+    B --> D[Direct VCF Extraction];
+    C --> E[Heuristic Annotation Engine];
+    D --> E;
+    E --> F[Analysis Session Context];
+    F --> G[Recharts Visualization Engine];
+    F --> H[AI Insight Engine];
+    F --> I[Persistence <br/> LocalStorage];
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 🧪 Included Synthetic Scenarios
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+For rapid platform evaluation, the system defaults with three pre-calculated pipelines designed to test visual density mappings:
+1. **Patient BRCA Tumor (Synthetic Cancer Variant)**: Demonstrates heavy structural degradation, extreme mutation load, and numerous critical frameshifting endpoints.
+2. **Spike Divergence (Viral Isolate)**: Demonstrates steady mutational drift exclusively constrained to non-structural Single Nucleotide Polymorphisms (SNPs).
+3. **Control Strain**: A nearly homologous mapping designed to show baseline variance artifacts.
 
-## Learn More
+---
 
-To learn more about Next.js, take a look at the following resources:
+## 💻 Technical Stack
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- **Framework**: Next.js 14+ (App Router)
+- **Language**: TypeScript (Strict Schema Typing)
+- **State Management**: Zustand (Integrated local caching)
+- **Visualization**: Recharts & Custom DOM Interpolation Arrays
+- **Styling**: Tailwind CSS v4 (Custom `oklch` Deep Navy & Scientific Neon tokens)
+- **UI Architecture**: shadcn/ui + Radix Primitives
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+---
 
-## Deploy on Vercel
+## ⚠️ Methodology Scope & Limitations
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+This software is strictly designed for **educational, exploratory, and portfolio demonstration purposes**. It is *not* parameterized for medical analysis.
+- **Diagnostics**: Predictions mapped over synthetic coordinates MUST NOT dictate or inform clinical decisions.
+- **Algorithmic Complexity**: The LLAE is designed for frontend demonstration. It does not mimic Enterprise-scale Burrows-Wheeler Transform (BWT) indexing or Needleman-Wunsch implementations required for Whole Genome Sequencing workloads.
+- **Scale**: Due to browser memory limits, sequence payloads should remain under 50MB.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
+
+## 🚀 Future Scope Implementation Maps
+
+1. **WebWorker Offloading**: Isolating the `LLAE` to dedicated WebWorkers to calculate highly divergent multi-megabase payloads without blocking the UI thread.
+2. **IGV.js Integration**: Upgrading the simple density heatmap to an embedded Integrative Genomics Viewer for real `.bam`/`.fasta` rendering.
+3. **ClinVar API Layer**: Hooking the `Annotation Engine` to query real clinical databases for dynamically matched SNP confidence data.
