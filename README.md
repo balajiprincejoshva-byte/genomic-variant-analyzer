@@ -2,7 +2,7 @@
 
 **A High-Performance, Client-Side Bioinformatics Pipeline for Genomic Divergence Mapping**
 
-![Genomic Variant Analyzer Demo](./demo.gif) *(Add your Demo GIF here)*
+![Genomic Variant Analyzer Demo](./demo.gif) 
 
 The Genomic Variant Analyzer is a biotech-grade web platform engineered to process raw sequence data, map anomalous divergence against a reference genome, and generate sophisticated, research-oriented interpretation reports.
 
